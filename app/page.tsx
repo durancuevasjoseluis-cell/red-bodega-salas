@@ -1043,7 +1043,7 @@
                       </svg>
                     </div>
                     <div>
-                      <p className="text-white font-semibold">+56 9 3485 0678</p>
+                      <p className="text-white font-semibold">+56 9 3495 0478</p>
                     </div>
                   </div>
 
@@ -1218,7 +1218,7 @@
 
           {/* WhatsApp flotante mejorado */}
           <a 
-            href="https://wa.me/56934850678?text=Hola%20quiero%20más%20información"
+            href="https://wa.me/56934950478?text=Hola%20quiero%20más%20información"
             target="_blank" 
             rel="noopener noreferrer"
             className="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 p-4 rounded-full shadow-2xl hover:shadow-green-500/50 transition-all duration-300 z-50 group animate-bounce hover:animate-none"
@@ -1360,7 +1360,7 @@
               </svg>
               <div>
                 <p className="text-blue-200 text-sm">Teléfono</p>
-                <a href="tel:+56934850678" className="text-white hover:text-red-400 transition-colors">+56 9 3485 0678</a>
+                <a href="tel:+56934850678" className="text-white hover:text-red-400 transition-colors">+56 9 3495 0478</a>
               </div>
             </li>
             <li className="flex items-start gap-3">
